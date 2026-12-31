@@ -57,7 +57,7 @@ Solidity smart contracts are found in `./contracts/`.
 
 ## Test Coverage
 
-The checked-in `truffle-config.js` sets neither the `solidity-coverage` plugin nor the Solidity `0.5.17` compiler. Before running coverage, copy the `compilers`, `plugins` and `networks.coverage` settings from `truffle-config_back.js` into your local configuration.
+The checked-in `truffle-config.js` sets neither the `solidity-coverage` plugin nor the Solidity `0.5.17` compiler. Before running coverage, copy the `compilers` and `plugins` settings from `truffle-config_back.js` into it. `truffle-config.js` also needs a `.secret` file to load.
 
 ```bash
 $ yarn truffle run coverage
